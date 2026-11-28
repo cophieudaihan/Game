@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+
+    <title>Real Economy - Economic Simulator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div>
+            <div class="eyebrow">
+                ECONOMIC SIMULATOR · MVP 0.1
+            </div>
+
+            <h1>Real Economy</h1>
+
+            <p>
+                Nền kinh tế mô phỏng
+                · Quản trị vốn NPC thủ công
+            </p>
+        </div>
+
+        <div class="top-actions">
+            <span class="pill">SIMULATION ONLY</span>
+
+            <button id="exportBtn" class="secondary">
+                Xuất dữ liệu
+            </button>
+
+            <label class="filebtn secondary">
+                Nhập dữ liệu
+                <input
+                    id="importFile"
+                    type="file"
+                    accept="application/json"
+                >
+            </label>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="notice">
+            <b>Chế độ chạy thử:</b>
+
+            Toàn bộ tiền là đơn vị mô phỏng,
+            không phải tiền thật và không thể nạp/rút.
+        </section>
+
+        <!-- THỐNG KÊ TỔNG QUAN -->
+
+        <section
+            class="stats"
+            id="stats">
+        </section>
+
+        <!-- THANH ĐIỀU HƯỚNG -->
+
+        <nav class="tabs">
+
+            <button
+                class="tab active"
+                data-tab="overview">
+                Tổng quan
+            </button>
+
+            <button
+                class="tab"
+                data-tab="npcs">
+                Doanh nghiệp NPC
+            </button>
+
+            <button
+                class="tab"
+                data-tab="capital">
+                Quản lý vốn
+            </button>
+
+            <button
+                class="tab"
+                data-tab="ledger">
+                Sổ cái
+            </button>
+
+            <button
+                class="tab"
+                data-tab="settings">
+                Cài đặt
+            </button>
+
+        </nav>
+
+        <!-- NỘI DUNG CÁC TRANG -->
+
+        <section
+            id="overview"
+            class="panel active">
+        </section>
+
+        <section
+            id="npcs"
+            class="panel">
+        </section>
+
+        <section
+            id="capital"
+            class="panel">
+        </section>
+
+        <section
+            id="ledger"
+            class="panel">
+        </section>
+
+        <section
+            id="settings"
+            class="panel">
+        </section>
+
+    </main>
+
+    <!-- THÔNG BÁO HỆ THỐNG -->
+
+    <div
+        id="toast"
+        class="toast">
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
